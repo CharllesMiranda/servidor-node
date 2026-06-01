@@ -27,6 +27,6 @@ app.post('/usuarios', (req, res) => {
     //res - resposta  
     
     //node --watch server.js ->--watch serve para ficar rodando o servidor e reiniciar
-    //automático toda vez que eu salvo o arquivo
+    //automático toda vez que eu salvo o arquivo.
 
    // mongodb+srv://charlles:miranda@users.l0r45t8.mongodb.net/Users?appName=Users
